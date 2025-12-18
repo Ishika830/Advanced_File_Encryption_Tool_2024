@@ -1,0 +1,32 @@
+2025-05-11 08:26:35,678 - INFO - AUDIT: 2fa_setup by anonymous - Two-factor authentication was set up
+2025-05-11 08:29:22,475 - INFO - AUDIT: 2fa_setup by anonymous - Two-factor authentication was set up
+2025-05-11 08:29:45,493 - INFO - AUDIT: login by Ishika Lovewanshi - User Ishika Lovewanshi logged in
+2025-05-11 08:31:10,432 - INFO - AUDIT: setup_self_destruct by Ishika Lovewanshi - Set up self-destruct for Minor project 2.enc at 2025-05-11T20:31:10.432653
+2025-05-11 08:31:10,432 - INFO - AUDIT: encrypt_file by Ishika Lovewanshi - Encrypted file What is Cloud.pdf
+2025-05-11 08:32:58,467 - INFO - AUDIT: decrypt_file by Ishika Lovewanshi - Decrypted file Minor project 2.enc
+2025-05-11 08:35:59,924 - INFO - AUDIT: hide_data by Ishika Lovewanshi - Hid file 3 rd sem result.jpg in image ISHIKA (DBMS).png
+2025-05-11 08:36:55,366 - INFO - AUDIT: steganography_error by Ishika Lovewanshi - Error in steganography: too many values to unpack (expected 3)
+2025-05-11 08:37:10,519 - INFO - AUDIT: steganography_error by Ishika Lovewanshi - Error in steganography: too many values to unpack (expected 3)
+2025-05-11 08:38:13,310 - INFO - AUDIT: save_settings by Ishika Lovewanshi - Updated application settings
+2025-05-11 08:38:41,805 - INFO - AUDIT: share_error by Ishika Lovewanshi - Error sharing file: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-b2453f50e89sm3057596a12.51 - gsmtp')
+2025-05-11 08:42:27,125 - INFO - AUDIT: share_error by Ishika Lovewanshi - Error sharing file: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-22fc82a1958sm39403665ad.229 - gsmtp')
+2025-05-20 11:54:43,674 - INFO - AUDIT: failed_login by anonymous - Invalid 2FA code for user Priyanka gupta
+2025-05-20 11:55:15,062 - INFO - AUDIT: failed_login by anonymous - Invalid 2FA code for user ishika lovewanshi
+2025-05-20 11:55:26,736 - INFO - AUDIT: failed_login by anonymous - Invalid 2FA code for user Ishika lovewanshi
+2025-05-20 11:55:40,255 - INFO - AUDIT: failed_login by anonymous - Invalid 2FA code for user Ishika lovewanshi
+2025-05-20 11:56:47,557 - INFO - AUDIT: login by Ishika lovewanshi - User Ishika lovewanshi logged in
+2025-05-20 11:57:54,119 - INFO - AUDIT: setup_self_destruct by Ishika lovewanshi - Set up self-destruct for Priyanka_encrypt.enc at 2025-05-21T11:57:54.119985
+2025-05-20 11:57:54,129 - INFO - AUDIT: encrypt_file by Ishika lovewanshi - Encrypted file bce unit 3.pdf
+2025-05-20 11:58:34,999 - INFO - AUDIT: decrypt_file by Ishika lovewanshi - Decrypted file Priyanka_encrypt.enc
+2025-05-20 12:00:58,440 - INFO - AUDIT: decrypt_file by Ishika lovewanshi - Decrypted file Priyanka_encrypt.enc
+2025-05-20 12:02:57,360 - INFO - AUDIT: setup_self_destruct by Ishika lovewanshi - Set up self-destruct for Priya_encrypt.enc at 2025-05-21T12:02:57.356196
+2025-05-20 12:02:57,362 - INFO - AUDIT: encrypt_file by Ishika lovewanshi - Encrypted file bce unit 3.pdf
+2025-05-20 12:04:43,433 - INFO - AUDIT: decrypt_file by Ishika lovewanshi - Decrypted file Priya_encrypt.enc
+2025-05-20 12:05:53,760 - INFO - AUDIT: setup_self_destruct by Ishika lovewanshi - Set up self-destruct for Priya_encrypt1.enc at 2025-05-21T12:05:53.760764
+2025-05-20 12:05:53,766 - INFO - AUDIT: encrypt_file by Ishika lovewanshi - Encrypted file What is Cloud.pdf
+2025-05-20 12:06:44,234 - INFO - AUDIT: decrypt_file by Ishika lovewanshi - Decrypted file Priya_encrypt1.enc
+2025-05-20 12:12:11,156 - INFO - AUDIT: hide_data by Ishika lovewanshi - Hid file Priya_encrypt1.enc in image Screenshot (15).png
+2025-05-20 12:13:52,004 - INFO - AUDIT: steganography_error by Ishika lovewanshi - Error in steganography: too many values to unpack (expected 3)
+2025-05-20 12:15:43,161 - INFO - AUDIT: steganography_error by Ishika lovewanshi - Error in steganography: too many values to unpack (expected 3)
+2025-05-20 12:17:31,005 - INFO - AUDIT: hide_data by Ishika lovewanshi - Hid file Priya_encrypt1.enc in image Screenshot (23).png
+2025-05-20 12:19:51,959 - INFO - AUDIT: steganography_error by Ishika lovewanshi - Error in steganography: 'utf-8' codec can't decode byte 0xb7 in position 0: invalid start byte
